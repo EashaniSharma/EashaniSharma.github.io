@@ -27,7 +27,7 @@ author:
   pronouns         : "she/her"  
   bio              : "PhD Candidate in Psycholinguistics | IIT Delhi"
   location         : "Delhi, India"
-  employer         : "Indian Institute of Technology Delhi"
+  employer         : "IIT Delhi"
   uri              : # URL
   email            : "Eashani.Sharma@hss.iitd.ac.in" 
 
@@ -56,7 +56,7 @@ author:
 
   # Social media
   artstation       : # Username
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          : #"bsky.app" # Replace this with you Bluesky username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
