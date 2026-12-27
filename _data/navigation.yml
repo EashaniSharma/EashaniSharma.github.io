@@ -8,11 +8,15 @@
 #      Markdown formatted page while the second is generated using JSON.
 
 main:
-  - title: "Publications"
+
+  - title: "Research"
+    url: /research/
+    
+  - title: "Research Output"
     url: /publications/
 
-  - title: "Presentations"
-    url: /talks/    
+  #- title: "Presentations"
+   # url: /talks/    
 
   #- title: "Teaching"
    # url: /teaching/    
